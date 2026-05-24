@@ -41,11 +41,11 @@ class pessoa:
 
             self.acordado = True
 
-            print(f'{self.nome} esta acordado')
+            print(f'{self.nome} esta acordado(a)')
 
         else:
 
-            print(f'{self.nome} ja esta acordado')
+            print(f'{self.nome} ja esta acordado(a)')
 
     def comer(self):
 
@@ -132,13 +132,13 @@ pessoa = pessoa(nome)
 while True:
 
     print('\n--Menu--')
-    print('1- para acordar')
-    print('2- para comer')
-    print('3- parar de comer')
-    print('4- para dirigir')
-    print('5- parar de dirigir')
-    print('6- dormir')
-    print('7- sair')
+    print('1- Acordar')
+    print('2- Comer')
+    print('3- Parar de Comer')
+    print('4- Dirigir')
+    print('5- Parar de Dirigir')
+    print('6- Dormir')
+    print('7- Sair')
 
     try:
 
